@@ -4628,5 +4628,1520 @@ const QUESTIONS_DB = [
         3: "Gerenciar servidores de arquivos EC2 com volumes EBS exige administração contínua de SO, backups e capacidade fixa."
       }
     }
+  },
+  {
+    id: 231,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Uma empresa deseja integrar o processamento de linguagem natural (PNL) em painéis de business intelligence (BI). A empresa quer fazer perguntas e receber respostas com visualizações relevantes. Qual serviço ou ferramenta da AWS atenderá a esses requisitos?",
+    options: [
+      "Amazon Lex",
+      "Amazon Rekognition",
+      "Amazon Macie",
+      "Amazon QuickSight Q"
+    ],
+    correctAnswers: [3],
+    explanation: {
+      correct: "O Amazon QuickSight Q é um recurso alimentado por machine learning que permite aos usuários fazer perguntas de negócios em linguagem natural e obter respostas instantâneas na forma de gráficos e visualizações.",
+      incorrect: {
+        0: "Amazon Lex é usado para construir chatbots e interfaces de conversação por voz e texto.",
+        1: "Amazon Rekognition analisa imagens e vídeos.",
+        2: "Amazon Macie descobre e protege dados confidenciais armazenados no Amazon S3."
+      }
+    }
+  },
+  {
+    id: 232,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Qual serviço AWS é um banco de dados relacional compatível com MySQL e PostgreSQL?",
+    options: [
+      "Amazon DynamoDB",
+      "Amazon Aurora",
+      "Amazon Neptune",
+      "Amazon Redshift"
+    ],
+    correctAnswers: [1],
+    explanation: {
+      correct: "O Amazon Aurora é um banco de dados relacional criado para a nuvem totalmente compatível com MySQL e PostgreSQL, oferecendo desempenho até cinco vezes superior ao MySQL padrão.",
+      incorrect: {
+        0: "Amazon DynamoDB é um banco de dados NoSQL de chave-valor e documentos.",
+        2: "Amazon Neptune é um banco de dados de grafos.",
+        3: "Amazon Redshift é um data warehouse colunar para análise de dados."
+      }
+    }
+  },
+  {
+    id: 233,
+    domain: "Conceitos de Nuvem",
+    question: "Qual princípio de design de arquitetura descreve a necessidade de isolar falhas entre componentes dependentes na Nuvem AWS?",
+    options: [
+      "Acople fracamente os componentes.",
+      "Projeto para automação.",
+      "Projeto para pontos únicos de falha.",
+      "Use um design monolítico."
+    ],
+    correctAnswers: [0],
+    explanation: {
+      correct: "Acoplar fracamente (Loose Coupling) os componentes reduz interdependências diretas, garantindo que a falha ou sobrecarga de um serviço não derrube todo o sistema.",
+      incorrect: {
+        1: "Projeto para automação foca em substituir tarefas manuais por scripts e pipelines.",
+        2: "Arquiteturas em nuvem devem eliminar pontos únicos de falha, nunca projetar para eles.",
+        3: "Designs monolíticos concentram dependências e dificultam o isolamento de falhas."
+      }
+    }
+  },
+  {
+    id: 234,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Qual serviço da AWS facilita o monitoramento e a solução de problemas de logs de aplicativos e recursos de nuvem?",
+    options: [
+      "Amazon CloudWatch",
+      "Amazon EC2",
+      "AWS CloudTrail",
+      "AWS Identity and Access Management (IAM)"
+    ],
+    correctAnswers: [0],
+    explanation: {
+      correct: "O Amazon CloudWatch coleta e monitora métricas, logs de aplicações e eventos operacionais em tempo real, facilitando o diagnóstico de problemas.",
+      incorrect: {
+        1: "Amazon EC2 fornece instâncias de computação virtual.",
+        2: "AWS CloudTrail audita chamadas de API e eventos de governança na conta.",
+        3: "AWS IAM gerencia identidades e permissões de acesso."
+      }
+    }
+  },
+  {
+    id: 235,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Qual serviço da AWS usa uma combinação de editores e assinantes?",
+    options: [
+      "AWS Lambda",
+      "Amazon Simple Notification Service (Amazon SNS)",
+      "Amazon CloudWatch",
+      "AWS CloudFormation"
+    ],
+    correctAnswers: [1],
+    explanation: {
+      correct: "O Amazon SNS utiliza o modelo Publish/Subscribe (pub/sub), onde editores enviam mensagens a um tópico e vários assinantes recebem essas notificações simultaneamente.",
+      incorrect: {
+        0: "AWS Lambda executa código serverless orientado a eventos.",
+        2: "Amazon CloudWatch monitora métricas e logs.",
+        3: "AWS CloudFormation provisiona infraestrutura como código."
+      }
+    }
+  },
+  {
+    id: 236,
+    domain: "Conceitos de Nuvem",
+    question: "Qual recurso do AWS Cloud Adoption Framework (AWS CAF) pertence à perspectiva de negócios?",
+    options: [
+      "Gerenciamento de programas e projetos",
+      "Observabilidade",
+      "Gerenciamento de alterações e liberações",
+      "Ciência de dados"
+    ],
+    correctAnswers: [3],
+    explanation: {
+      correct: "Ciência de dados (Data Science), monetização de dados e estratégia de produto são capacidades da perspectiva de Negócios (Business) do AWS CAF.",
+      incorrect: {
+        0: "Gerenciamento de programas e projetos pertence à perspectiva de Governança.",
+        1: "Observabilidade pertence à perspectiva de Operações.",
+        2: "Gerenciamento de alterações e liberações pertence à perspectiva de Operações."
+      }
+    }
+  },
+  {
+    id: 237,
+    domain: "Conceitos de Nuvem",
+    question: "Qual perspectiva no AWS Cloud Adoption Framework (AWS CAF) inclui um recurso para dados bem projetados e arquitetura analítica?",
+    options: [
+      "Plataforma",
+      "Governança",
+      "Operações",
+      "Segurança"
+    ],
+    correctAnswers: [0],
+    explanation: {
+      correct: "A perspectiva de Plataforma (Platform) abrange arquitetura de plataformas, engenharia de dados e arquitetura analítica.",
+      incorrect: {
+        1: "Governança foca em controle financeiro, gestão de portfólio e gestão de riscos.",
+        2: "Operações foca em observabilidade, disponibilidade e gestão de incidentes.",
+        3: "Segurança foca na proteção de dados, identidades e infraestrutura."
+      }
+    }
+  },
+  {
+    id: 238,
+    domain: "Conceitos de Nuvem",
+    question: "Quais opções são recursos de perspectiva de pessoas do AWS Cloud Adoption Framework (AWS CAF)? (Escolha dois.)",
+    options: [
+      "Gestão de portfólio",
+      "Desenvolvimento de aplicativos modernos",
+      "Alinhamento organizacional",
+      "Gestão de riscos",
+      "Desenho da organização"
+    ],
+    correctAnswers: [2, 4],
+    explanation: {
+      correct: "Alinhamento organizacional (Organizational Alignment) e Desenho da organização (Organization Design) pertencem à perspectiva de Pessoas do AWS CAF.",
+      incorrect: {
+        0: "Gestão de portfólio pertence à perspectiva de Governança.",
+        1: "Desenvolvimento de aplicativos modernos pertence à perspectiva de Plataforma.",
+        3: "Gestão de riscos pertence à perspectiva de Governança."
+      }
+    }
+  },
+  {
+    id: 239,
+    domain: "Conceitos de Nuvem",
+    question: "Uma empresa precisa de uma ponte entre a tecnologia e os negócios para ajudar a evoluir para uma cultura de crescimento e aprendizagem contínuos. Qual perspectiva no AWS Cloud Adoption Framework (AWS CAF) serve como essa ponte?",
+    options: [
+      "Pessoas",
+      "Segurança",
+      "Governança",
+      "Operações"
+    ],
+    correctAnswers: [0],
+    explanation: {
+      correct: "A perspectiva de Pessoas (People) atua como ponte entre tecnologia e negócios, acelerando a adoção por meio de evolução cultural, liderança e fluência na nuvem.",
+      incorrect: {
+        1: "Segurança foca na integridade e conformidade dos sistemas.",
+        2: "Governança foca na maximização de benefícios organizacionais e redução de riscos.",
+        3: "Operações foca na entrega contínua e confiável dos serviços."
+      }
+    }
+  },
+  {
+    id: 240,
+    domain: "Segurança e Conformidade",
+    question: "Qual opção é de responsabilidade da AWS no modelo de responsabilidade compartilhada da AWS?",
+    options: [
+      "Gerenciamento de patches para aplicativos executados em instâncias do Amazon EC2",
+      "Identidade do aplicativo e gerenciamento de acesso",
+      "Segurança de dados de aplicativos",
+      "Gerenciamento de patches da infraestrutura subjacente para serviços gerenciados"
+    ],
+    correctAnswers: [3],
+    explanation: {
+      correct: "Em serviços gerenciados (como Amazon RDS, DynamoDB e Lambda), a AWS é responsável por aplicar patches e manter o sistema operacional e a infraestrutura subjacente.",
+      incorrect: {
+        0: "Aplicar patches em aplicativos rodando em EC2 é responsabilidade do cliente.",
+        1: "Gerenciar identidades e acessos (IAM) é responsabilidade do cliente.",
+        2: "A segurança e criptografia dos dados dos aplicativos pertence ao cliente."
+      }
+    }
+  },
+  {
+    id: 241,
+    domain: "Conceitos de Nuvem",
+    question: "Quais princípios de design uma empresa deve aplicar às cargas de trabalho da Nuvem AWS para maximizar a sustentabilidade e minimizar o impacto ambiental? (Escolha dois.)",
+    options: [
+      "Reduza a necessidade dos usuários reinstalar aplicativos.",
+      "Forçar reinstalações frequentes de aplicativos pelos usuários.",
+      "Minimizar o uso de serviços gerenciados.",
+      "Maximize a utilização de instâncias do Amazon EC2.",
+      "Minimizar a utilização de instâncias do Amazon EC2."
+    ],
+    correctAnswers: [0, 3],
+    explanation: {
+      correct: "O pilar de Sustentabilidade recomenda maximizar a utilização dos recursos provisionados (evitando capacidade ociosa) e reduzir o impacto do dispositivo do cliente (evitando atualizações ou reinstalações desnecessárias).",
+      incorrect: {
+        1: "Forçar downloads e reinstalações frequentes aumenta o consumo de rede e energia nos dispositivos finais.",
+        2: "A AWS recomenda maximizar o uso de serviços gerenciados para compartilhar infraestrutura de forma mais eficiente.",
+        4: "Subutilizar instâncias desperdiça energia; o objetivo é maximizar a eficiência por recurso ativo."
+      }
+    }
+  },
+  {
+    id: 242,
+    domain: "Conceitos de Nuvem",
+    question: "Qual pilar do AWS Well-Architected Framework se concentra na alocação estruturada e simplificada de recursos de computação?",
+    options: [
+      "Eficiência de desempenho",
+      "Excelência operacional",
+      "Sustentabilidade",
+      "Confiabilidade"
+    ],
+    correctAnswers: [0],
+    explanation: {
+      correct: "O pilar de Eficiência de Desempenho (Performance Efficiency) concentra-se no uso estruturado e eficiente de recursos de computação e na escolha das soluções ideais conforme os requisitos evoluem.",
+      incorrect: {
+        1: "Excelência operacional foca em automação, monitoramento e melhoria contínua de processos.",
+        2: "Sustentabilidade foca na redução do impacto ambiental e consumo energético.",
+        3: "Confiabilidade foca na recuperação automática de falhas e disponibilidade."
+      }
+    }
+  },
+  {
+    id: 243,
+    domain: "Conceitos de Nuvem",
+    question: "Quais recursos do AWS Cloud Adoption Framework (AWS CAF) pertencem à perspectiva de governança? (Escolha dois.)",
+    options: [
+      "Gestão de riscos",
+      "Gerenciamento de programas e projetos",
+      "Gestão de produtos",
+      "Gestão de portfólio",
+      "Gestão de eventos"
+    ],
+    correctAnswers: [0, 3],
+    explanation: {
+      correct: "Gestão de riscos (Risk Management) e Gestão de portfólio (Portfolio Management) fazem parte da perspectiva de Governança do AWS CAF.",
+      incorrect: {
+        1: "Gerenciamento de programas e projetos pertence à perspectiva de Governança, mas apenas Gestão de riscos e Gestão de portfólio estão entre as alternativas corretas combinadas aqui.",
+        2: "Gestão de produtos pertence à perspectiva de Negócios.",
+        4: "Gestão de eventos pertence à perspectiva de Operações."
+      }
+    }
+  },
+  {
+    id: 244,
+    domain: "Faturamento, Preços e Suporte",
+    question: "Uma empresa deseja usar o AWS Managed Services (AMS) para suporte operacional e quer entender o escopo do AMS. Qual recurso do AMS atenderá a esses requisitos?",
+    options: [
+      "Monitoramento de log de aplicativos",
+      "Configuração do pipeline DevSecOps",
+      "Zona de destino e gerenciamento de rede",
+      "Desenvolvimento de aplicativos do cliente"
+    ],
+    correctAnswers: [2],
+    explanation: {
+      correct: "O AWS Managed Services (AMS) opera a infraestrutura AWS em nome do cliente, incluindo gerenciamento de landing zones, rede, segurança, patches e backups.",
+      incorrect: {
+        0: "O AMS gerencia a infraestrutura subjacente, não o código ou logs internos da lógica de negócios.",
+        1: "A criação de pipelines DevSecOps do aplicativo pertence à equipe de desenvolvimento.",
+        3: "O AMS não desenvolve aplicações personalizadas para o cliente."
+      }
+    }
+  },
+  {
+    id: 245,
+    domain: "Segurança e Conformidade",
+    question: "Uma empresa deseja usar recursos de machine learning para analisar dados de log de suas instâncias do Amazon EC2 e conduzir investigações de segurança com eficiência. Qual serviço da AWS atenderá a esses requisitos?",
+    options: [
+      "Amazon QuickSight",
+      "Amazon GuardDuty",
+      "Amazon Detective",
+      "Amazon Inspector"
+    ],
+    correctAnswers: [2],
+    explanation: {
+      correct: "O Amazon Detective utiliza machine learning e gráficos de comportamento para analisar logs (VPC Flow Logs, CloudTrail, GuardDuty) e investigar rapidamente a causa raiz de incidentes de segurança.",
+      incorrect: {
+        0: "Amazon QuickSight é uma ferramenta de Business Intelligence.",
+        1: "Amazon GuardDuty detecta ameaças ativas, mas o Amazon Detective é projetado especificamente para investigar e analisar a causa raiz.",
+        3: "Amazon Inspector verifica vulnerabilidades de software."
+      }
+    }
+  },
+  {
+    id: 246,
+    domain: "Segurança e Conformidade",
+    question: "Uma empresa está lançando um aplicativo móvel na Nuvem AWS. A empresa deseja que os usuários do aplicativo façam login por meio de provedores de identidade de mídia social (IdPs). Qual serviço da AWS atenderá a esse requisito?",
+    options: [
+      "Amazon Cognito",
+      "AWS Secrets Manager",
+      "Amazon CloudFront",
+      "AWS Lambda"
+    ],
+    correctAnswers: [0],
+    explanation: {
+      correct: "O Amazon Cognito fornece autenticação, autorização e gerenciamento de usuários para aplicativos web e móveis, suportando login federado com Google, Facebook, Apple e Amazon.",
+      incorrect: {
+        1: "AWS Secrets Manager armazena e rotaciona segredos e credenciais de banco de dados.",
+        2: "Amazon CloudFront é uma rede de entrega de conteúdo (CDN).",
+        3: "AWS Lambda executa código serverless."
+      }
+    }
+  },
+  {
+    id: 247,
+    domain: "Segurança e Conformidade",
+    question: "Uma empresa deseja definir uma política central de proteção de dados que funcione em todos os serviços da AWS para recursos de computação, armazenamento e banco de dados. Qual serviço da AWS atenderá a esse requisito?",
+    options: [
+      "AWS Elastic Disaster Recovery",
+      "AWS Batch",
+      "AWS Backup",
+      "Amazon FSx"
+    ],
+    correctAnswers: [2],
+    explanation: {
+      correct: "O AWS Backup centraliza e automatiza políticas de backup e proteção de dados em vários serviços da AWS (EC2, EBS, RDS, DynamoDB, EFS, FSx e Storage Gateway).",
+      incorrect: {
+        0: "AWS Elastic Disaster Recovery foca na replicação contínua e recuperação rápida de servidores após desastres.",
+        1: "AWS Batch executa trabalhos de computação em lote.",
+        3: "Amazon FSx fornece sistemas de arquivos gerenciados."
+      }
+    }
+  },
+  {
+    id: 248,
+    domain: "Faturamento, Preços e Suporte",
+    question: "Uma empresa precisa categorizar e rastrear o custo de uso da AWS com base nas categorias de negócios. Qual serviço ou recurso da AWS a empresa deve usar para atender a esses requisitos?",
+    options: [
+      "AWS Security Hub",
+      "Tags de alocação de custos",
+      "AWS Cost and Usage Report",
+      "AWS Organizations"
+    ],
+    correctAnswers: [1],
+    explanation: {
+      correct: "As Tags de alocação de custos (Cost Allocation Tags) permitem rotular recursos por centro de custo, projeto ou departamento para rastrear gastos detalhados nos relatórios de faturamento.",
+      incorrect: {
+        0: "AWS Security Hub centraliza alertas de segurança.",
+        2: "AWS Cost and Usage Report exporta dados brutos de faturamento, dependendo das tags para categorização interna.",
+        3: "AWS Organizations agrupa contas, enquanto as tags categorizam recursos individuais."
+      }
+    }
+  },
+  {
+    id: 249,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Qual serviço da AWS pode migrar dados entre serviços de armazenamento da AWS?",
+    options: [
+      "AWS DataSync",
+      "AWS Direct Connect",
+      "AWS Lake Formation",
+      "Amazon S3"
+    ],
+    correctAnswers: [0],
+    explanation: {
+      correct: "O AWS DataSync automatiza e acelera a transferência online de dados tanto entre armazenamento local e a AWS quanto entre diferentes serviços de armazenamento da AWS (como S3, EFS e FSx).",
+      incorrect: {
+        1: "AWS Direct Connect é uma conexão de rede dedicada.",
+        2: "AWS Lake Formation facilita a criação e governança de data lakes.",
+        3: "Amazon S3 é um serviço de armazenamento de objetos."
+      }
+    }
+  },
+  {
+    id: 250,
+    domain: "Faturamento, Preços e Suporte",
+    question: "Quais planos de suporte da AWS fornecem acesso a um gerente de conta técnica (TAM) da AWS? (Escolha duas.)",
+    options: [
+      "AWS Basic Support",
+      "AWS Enterprise Support",
+      "AWS Developer Support",
+      "AWS Business Support",
+      "AWS Enterprise On-Ramp Support"
+    ],
+    correctAnswers: [1, 4],
+    explanation: {
+      correct: "Tanto o AWS Enterprise Support (TAM dedicado) quanto o AWS Enterprise On-Ramp Support (pool de TAMs) incluem acesso a um Gerente Técnico de Contas.",
+      incorrect: {
+        0: "Basic Support oferece apenas suporte de faturamento e documentação.",
+        2: "Developer Support oferece suporte técnico por e-mail em horário comercial, sem TAM.",
+        3: "Business Support oferece suporte 24/7, mas não inclui TAM."
+      }
+    }
+  },
+  {
+    id: 251,
+    domain: "Conceitos de Nuvem",
+    question: "Onde os usuários podem encontrar exemplos de designs de soluções da Nuvem AWS?",
+    options: [
+      "AWS Marketplace",
+      "AWS Architecture Center",
+      "AWS Trusted Advisor",
+      "AWS Service Catalog"
+    ],
+    correctAnswers: [1],
+    explanation: {
+      correct: "O AWS Architecture Center reúne arquiteturas de referência, diagramas, whitepapers e exemplos práticos de soluções projetadas por especialistas da AWS.",
+      incorrect: {
+        0: "AWS Marketplace é uma loja de softwares de terceiros.",
+        2: "AWS Trusted Advisor analisa sua conta e recomenda boas práticas.",
+        3: "AWS Service Catalog gerencia catálogos internos de produtos aprovados."
+      }
+    }
+  },
+  {
+    id: 252,
+    domain: "Segurança e Conformidade",
+    question: "Uma empresa precisa verificar chaves de acesso IAM que não foram rotacionadas recentemente. Qual serviço AWS a empresa deve usar para atender a esse requisito?",
+    options: [
+      "Amazon Cognito",
+      "AWS WAF",
+      "AWS Shield",
+      "AWS Trusted Advisor"
+    ],
+    correctAnswers: [3],
+    explanation: {
+      correct: "O AWS Trusted Advisor verifica automaticamente a idade das chaves de acesso IAM e alerta quando alguma chave está ativa há mais de 90 dias sem rotação.",
+      incorrect: {
+        0: "Amazon Cognito gerencia autenticação de usuários finais em aplicativos.",
+        1: "AWS WAF protege aplicações web contra ataques HTTP.",
+        2: "AWS Shield protege contra ataques DDoS."
+      }
+    }
+  },
+  {
+    id: 253,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Quais dos seguintes podem ser componentes de uma VPC na Nuvem AWS? (Escolha duas.)",
+    options: [
+      "AWS Storage Gateway",
+      "Sub-rede",
+      "Amazon API Gateway",
+      "Internet Gateway",
+      "Buckets e objetos do Amazon S3"
+    ],
+    correctAnswers: [1, 3],
+    explanation: {
+      correct: "Sub-redes (Subnets) e Internet Gateways são componentes estruturais internos de uma Amazon VPC.",
+      incorrect: {
+        0: "AWS Storage Gateway é um serviço híbrido implantado localmente ou em EC2.",
+        2: "Amazon API Gateway é um serviço regional gerenciado fora da VPC.",
+        4: "Amazon S3 é um serviço regional de armazenamento de objetos fora da VPC."
+      }
+    }
+  },
+  {
+    id: 254,
+    domain: "Segurança e Conformidade",
+    question: "Qual serviço da AWS uma empresa pode usar para gerenciar chaves de criptografia na nuvem?",
+    options: [
+      "AWS License Manager",
+      "AWS CloudHSM",
+      "AWS Directory Service",
+      "AWS Certificate Manager (ACM)"
+    ],
+    correctAnswers: [1],
+    explanation: {
+      correct: "O AWS CloudHSM oferece módulos de segurança de hardware (HSM) dedicados na nuvem para gerar, armazenar e gerenciar suas próprias chaves criptográficas em conformidade rigorosa.",
+      incorrect: {
+        0: "AWS License Manager gerencia licenças de software.",
+        2: "AWS Directory Service gerencia diretórios Active Directory na AWS.",
+        3: "AWS Certificate Manager provisiona e renova certificados SSL/TLS."
+      }
+    }
+  },
+  {
+    id: 255,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Qual serviço ou ferramenta da AWS dá a uma empresa a capacidade de liberar alterações de aplicativos de forma automatizada?",
+    options: [
+      "Amazon AppFlow",
+      "AWS PrivateLink",
+      "Amazon EKS Distro",
+      "AWS CodeDeploy"
+    ],
+    correctAnswers: [3],
+    explanation: {
+      correct: "O AWS CodeDeploy automatiza implantações de código em instâncias EC2, servidores locais, funções Lambda e serviços ECS, minimizando o tempo de inatividade.",
+      incorrect: {
+        0: "Amazon AppFlow integra e transfere dados entre aplicativos SaaS e serviços AWS.",
+        1: "AWS PrivateLink fornece conectividade privada entre VPCs e serviços.",
+        2: "Amazon EKS Distro é uma distribuição open-source do Kubernetes mantida pela AWS."
+      }
+    }
+  },
+  {
+    id: 256,
+    domain: "Segurança e Conformidade",
+    question: "Qual serviço ou recurso da AWS uma empresa pode usar para implantar regras do AWS WAF?",
+    options: [
+      "Amazon EC2",
+      "Application Load Balancer",
+      "AWS Trusted Advisor",
+      "Network Load Balancer"
+    ],
+    correctAnswers: [1],
+    explanation: {
+      correct: "O AWS WAF pode ser associado diretamente ao Amazon CloudFront, Application Load Balancer (ALB), Amazon API Gateway e AWS AppSync para filtrar requisições HTTP/HTTPS.",
+      incorrect: {
+        0: "O AWS WAF não é anexado diretamente a instâncias EC2 individuais (usa-se um ALB ou CloudFront na frente).",
+        2: "AWS Trusted Advisor fornece recomendações de boas práticas.",
+        3: "Network Load Balancer opera na camada 4 (TCP/UDP), não suportando regras HTTP de camada 7 do AWS WAF."
+      }
+    }
+  },
+  {
+    id: 257,
+    domain: "Faturamento, Preços e Suporte",
+    question: "Uma empresa armazena uma grande quantidade de dados que os auditores acessam apenas duas vezes por ano. Qual classe de armazenamento Amazon S3 a empresa deve usar para armazenar os dados com o MENOR custo?",
+    options: [
+      "Amazon S3 Standard",
+      "Amazon S3 Glacier Instant Retrieval",
+      "Amazon S3 Outposts",
+      "Amazon S3 Intelligent-Tiering"
+    ],
+    correctAnswers: [1],
+    explanation: {
+      correct: "Entre as opções listadas, o Amazon S3 Glacier Instant Retrieval oferece o menor custo de armazenamento para dados raramente acessados (como uma ou duas vezes por ano) mantendo acesso imediato em milissegundos.",
+      incorrect: {
+        0: "S3 Standard tem custo de armazenamento muito mais alto, ideal para acessos frequentes.",
+        2: "S3 Outposts armazena dados localmente em hardware dedicado AWS Outposts.",
+        3: "S3 Intelligent-Tiering cobra taxa de monitoramento por objeto e é mais caro que o Glacier para arquivamento."
+      }
+    }
+  },
+  {
+    id: 258,
+    domain: "Segurança e Conformidade",
+    question: "Quais das seguintes opções são maneiras de melhorar a segurança na AWS? (Escolha duas.)",
+    options: [
+      "Concedendo as permissões mais amplas para todas as funções do IAM",
+      "Usando o AWS Artifact",
+      "Usando verificações de segurança do AWS Trusted Advisor",
+      "Executando código de aplicativo com AWS Cloud",
+      "Habilitando autenticação multifator (MFA) com Amazon Cognito"
+    ],
+    correctAnswers: [2, 4],
+    explanation: {
+      correct: "Usar as verificações de segurança do AWS Trusted Advisor (para detectar falhas de configuração) e habilitar autenticação multifator (MFA) no Amazon Cognito fortalecem diretamente a segurança.",
+      incorrect: {
+        0: "Conceder permissões amplas viola o princípio de privilégio mínimo.",
+        1: "AWS Artifact serve para baixar relatórios de conformidade da AWS, não melhora a segurança técnica da conta.",
+        3: "Executar código por si só não configura melhoria de segurança."
+      }
+    }
+  },
+  {
+    id: 259,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Uma empresa quer armazenar seus arquivos na Nuvem AWS. Os usuários precisam conseguir baixar esses arquivos diretamente usando uma URL pública. Qual serviço ou recurso da AWS atenderá a esse requisito?",
+    options: [
+      "Amazon Redshift",
+      "Amazon S3",
+      "Amazon Elastic File System (Amazon EFS)",
+      "Amazon Elastic Block Store (Amazon EBS)"
+    ],
+    correctAnswers: [1],
+    explanation: {
+      correct: "Cada objeto armazenado no Amazon S3 possui uma URL HTTP/HTTPS exclusiva e pode ser disponibilizado publicamente para download direto via navegador.",
+      incorrect: {
+        0: "Amazon Redshift é um data warehouse analítico.",
+        2: "Amazon EFS é montado via NFS dentro de uma VPC, sem URLs públicas diretas por arquivo.",
+        3: "Amazon EBS são volumes em bloco anexados a instâncias EC2."
+      }
+    }
+  },
+  {
+    id: 260,
+    domain: "Conceitos de Nuvem",
+    question: "Um usuário está movendo uma carga de trabalho de um data center local para uma arquitetura que é distribuída entre o data center local e a Nuvem AWS. Que tipo de migração é essa?",
+    options: [
+      "Híbrida para nuvem nativa",
+      "On-premises para nuvem nativa",
+      "On-premises para híbrida",
+      "Nuvem nativa para híbrida"
+    ],
+    correctAnswers: [2],
+    explanation: {
+      correct: "Mover parte da carga de trabalho de um ambiente totalmente local (On-premises) mantendo integração contínua com recursos locais caracteriza uma migração On-premises para híbrida.",
+      incorrect: {
+        0: "A origem é totalmente local, não híbrida.",
+        1: "Como parte dos recursos permanece no data center local, o destino é híbrido, não 100% nuvem nativa.",
+        3: "A origem não era nuvem nativa."
+      }
+    }
+  },
+  {
+    id: 261,
+    domain: "Conceitos de Nuvem",
+    question: "Uma empresa está planejando migrar aplicativos para a Nuvem AWS. Durante uma auditoria de sistema, a empresa descobre que seu aplicativo de sistema de gerenciamento de conteúdo (CMS) é incompatível com ambientes de nuvem. Quais estratégias de migração ajudarão a empresa a migrar o aplicativo CMS com o MENOR esforço? (Escolha duas.)",
+    options: [
+      "Replataforma",
+      "Recompra",
+      "Aposentar-se",
+      "Refatorar",
+      "Re-ospedar"
+    ],
+    correctAnswers: [1, 2],
+    explanation: {
+      correct: "Quando um aplicativo legado é incompatível com a nuvem, as opções de menor esforço são Recompra (Repurchase — substituir por um produto SaaS moderno) ou Aposentar-se (Retire — desativar o sistema se não for mais necessário).",
+      incorrect: {
+        0: "Replataforma exige adaptar componentes do sistema para rodar na nuvem.",
+        3: "Refatorar exige reescrever o código da aplicação, sendo a estratégia de maior esforço.",
+        4: "Re-ospedar (Lift-and-shift) não funciona se o sistema for tecnicamente incompatível com o ambiente de nuvem."
+      }
+    }
+  },
+  {
+    id: 262,
+    domain: "Segurança e Conformidade",
+    question: "Uma empresa tem uma política de IAM gerenciada que não concede as permissões necessárias aos usuários para realizar as tarefas exigidas. Como isso pode ser resolvido?",
+    options: [
+      "Use o AWS Key Management Service (AWS KMS) para criar uma chave gerenciada pelo cliente.",
+      "Habilite o AWS Shield Advanced.",
+      "Crie uma política IAM personalizada.",
+      "Use uma regra gerenciada de firewall de aplicativo web (WAF) de terceiros do AWS Marketplace."
+    ],
+    correctAnswers: [2],
+    explanation: {
+      correct: "Quando nenhuma política gerenciada pela AWS atende exatamente às necessidades da função, o administrador deve criar uma política gerenciada pelo cliente (política IAM personalizada) com as permissões específicas.",
+      incorrect: {
+        0: "AWS KMS gerencia chaves de criptografia, não permissões de ações de usuários.",
+        1: "AWS Shield Advanced protege contra ataques DDoS.",
+        3: "Regras do AWS WAF filtram tráfego web HTTP, não permissões IAM."
+      }
+    }
+  },
+  {
+    id: 263,
+    domain: "Segurança e Conformidade",
+    question: "Qual das alternativas a seguir é uma característica do usuário root da conta da AWS?",
+    options: [
+      "O usuário root é a primeira identidade de login disponível quando uma conta da AWS é criada.",
+      "O usuário root é o único usuário que pode acessar o AWS Management Console.",
+      "O usuário root é o único usuário que pode ser configurado com autenticação multifator (MFA).",
+      "O usuário root possui uma senha que não pode ser alterada."
+    ],
+    correctAnswers: [0],
+    explanation: {
+      correct: "Ao criar uma nova conta da AWS, o usuário root (acessado com o e-mail e senha de cadastro) é a primeira identidade criada e possui acesso irrestrito a todos os recursos.",
+      incorrect: {
+        1: "Qualquer usuário IAM com senha habilitada pode acessar o AWS Management Console.",
+        2: "Todos os usuários IAM também podem e devem ser configurados com MFA.",
+        3: "A senha do usuário root pode ser alterada a qualquer momento."
+      }
+    }
+  },
+  {
+    id: 264,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Uma empresa deseja implementar rapidamente um pipeline de integração/entrega contínua (CI/CD). Qual serviço da AWS atenderá a esse requisito?",
+    options: [
+      "AWS Config",
+      "AWS DataSync",
+      "AWS CodeStar",
+      "Amazon Cognito"
+    ],
+    correctAnswers: [2],
+    explanation: {
+      correct: "O AWS CodeStar fornece uma interface unificada e modelos prontos para configurar rapidamente todo o ciclo de desenvolvimento e pipelines de CI/CD (integrando CodeCommit, CodeBuild e CodeDeploy).",
+      incorrect: {
+        0: "AWS Config audita configurações de recursos.",
+        1: "AWS DataSync transfere arquivos entre armazenamento local e AWS.",
+        3: "Amazon Cognito gerencia autenticação de usuários em aplicativos."
+      }
+    }
+  },
+  {
+    id: 265,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Que tipo de armazenamento AWS é efêmero e é excluído quando uma instância do Amazon EC2 é interrompida ou encerrada?",
+    options: [
+      "Amazon Elastic File System (Amazon EFS)",
+      "Amazon EC2 instance store",
+      "Amazon S3",
+      "Amazon Elastic Block Store (Amazon EBS)"
+    ],
+    correctAnswers: [1],
+    explanation: {
+      correct: "O Amazon EC2 Instance Store oferece armazenamento temporário em nível de bloco fisicamente anexado ao servidor host; os dados são perdidos se a instância for parada ou encerrada.",
+      incorrect: {
+        0: "Amazon EFS é armazenamento persistente compartilhado via NFS.",
+        2: "Amazon S3 é armazenamento persistente de objetos.",
+        3: "Amazon EBS é armazenamento persistente em blocos independente do ciclo de vida da instância."
+      }
+    }
+  },
+  {
+    id: 266,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Uma empresa deseja fornecer acesso a compartilhamentos de arquivos do Windows na AWS a partir de suas cargas de trabalho locais. A empresa não deseja fornecer nenhuma infraestrutura ou aplicativos adicionais em seu data center. Qual serviço da AWS atenderá a esses requisitos?",
+    options: [
+      "AWS Snow Family",
+      "AWS DataSync",
+      "Amazon S3",
+      "Amazon FSx File Gateway"
+    ],
+    correctAnswers: [3],
+    explanation: {
+      correct: "O Amazon FSx File Gateway fornece acesso de baixa latência e cache local a compartilhamentos de arquivos totalmente gerenciados do Amazon FSx for Windows File Server a partir de ambientes locais.",
+      incorrect: {
+        0: "AWS Snow Family é usado para transporte offline de grandes volumes de dados.",
+        1: "AWS DataSync realiza transferência agendada de dados, não acesso contínuo em tempo real.",
+        2: "Amazon S3 é armazenamento de objetos sem suporte nativo a SMB/Active Directory."
+      }
+    }
+  },
+  {
+    id: 267,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Uma empresa de comércio eletrônico deseja usar o Amazon EC2 Auto Scaling para adicionar e remover instâncias do EC2 com base na utilização da CPU. Qual serviço ou recurso da AWS pode iniciar uma ação de Auto Scaling do Amazon EC2 para atingir essa meta?",
+    options: [
+      "Amazon Simple Notification Service (Amazon SNS)",
+      "AWS Systems Manager",
+      "Amazon Simple Queue Service (Amazon SQS)",
+      "Alarme do Amazon CloudWatch"
+    ],
+    correctAnswers: [3],
+    explanation: {
+      correct: "Um Alarme do Amazon CloudWatch monitora métricas como a utilização média da CPU e aciona automaticamente as políticas de escalonamento do Amazon EC2 Auto Scaling.",
+      incorrect: {
+        0: "Amazon SNS envia notificações e mensagens pub/sub.",
+        1: "AWS Systems Manager gerencia operações e configurações de instâncias.",
+        2: "Amazon SQS é um serviço de filas de mensagens."
+      }
+    }
+  },
+  {
+    id: 268,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Uma empresa armazena relatórios mensais em um bucket do Amazon S3. A empresa exporta os dados do relatório em arquivos de valores separados por vírgula (.csv). Um desenvolvedor deseja escrever uma consulta simples que possa ler todos esses arquivos e gerar um relatório resumido. Qual serviço ou recurso da AWS o desenvolvedor deve usar para atender a esses requisitos com a MENOR sobrecarga operacional?",
+    options: [
+      "Amazon Athena",
+      "Amazon Redshift",
+      "Amazon EC2",
+      "Amazon S3 Select"
+    ],
+    correctAnswers: [0],
+    explanation: {
+      correct: "O Amazon Athena permite executar consultas SQL padrão diretamente sobre múltiplos arquivos CSV armazenados no S3 sem provisionar servidores ou carregar os dados em um banco.",
+      incorrect: {
+        1: "Amazon Redshift exige provisionar e manter um cluster de data warehouse.",
+        2: "Amazon EC2 exigiria configurar servidores e scripts personalizados.",
+        3: "Amazon S3 Select filtra apenas um único objeto por vez, não agregando múltiplos arquivos em um relatório resumido."
+      }
+    }
+  },
+  {
+    id: 269,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Quais serviços da AWS fazem uso de pontos de presença globais? (Escolha dois.)",
+    options: [
+      "Amazon VPC",
+      "AWS Global Accelerator",
+      "Amazon CloudFront",
+      "AWS Wavelength",
+      "AWS Fargate"
+    ],
+    correctAnswers: [1, 2],
+    explanation: {
+      correct: "Tanto o Amazon CloudFront (para cache de conteúdo CDN) quanto o AWS Global Accelerator (para ingestão e roteamento otimizado de tráfego na borda) utilizam a rede global de pontos de presença (Edge Locations) da AWS.",
+      incorrect: {
+        0: "Amazon VPC é um recurso regional.",
+        3: "AWS Wavelength utiliza Wavelength Zones dentro de redes 5G de operadoras, não Edge Locations.",
+        4: "AWS Fargate executa contêineres dentro de Regiões AWS."
+      }
+    }
+  },
+  {
+    id: 270,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Um usuário precisa de um banco de dados relacional, mas não possui recursos para gerenciar o hardware, a resiliência e a replicação. Qual opção de serviço da AWS atende aos requisitos do usuário?",
+    options: [
+      "Escolha Amazon ElastiCache para Redis.",
+      "Execute o MySQL no Amazon Elastic Container Service (Amazon ECS).",
+      "Escolha Amazon RDS para MySQL.",
+      "Execute o MySQL no Amazon EC2."
+    ],
+    correctAnswers: [2],
+    explanation: {
+      correct: "O Amazon RDS para MySQL é um banco de dados relacional totalmente gerenciado em que a AWS automatiza o provisionamento de hardware, backups, aplicação de patches e replicação Multi-AZ.",
+      incorrect: {
+        0: "Amazon ElastiCache para Redis é um armazenamento de chave-valor em memória, não um banco relacional.",
+        1: "Rodar MySQL em contêineres no ECS exige que o cliente gerencie armazenamento, backups e replicação do banco.",
+        3: "Rodar MySQL no EC2 exige gerenciamento completo do sistema operacional e do banco de dados."
+      }
+    }
+  },
+  {
+    id: 271,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Uma empresa deseja estabelecer uma conexão de rede privada entre a AWS e sua rede corporativa. Qual serviço ou recurso da AWS atenderá a esse requisito?",
+    options: [
+      "Amazon Route 53",
+      "VPC peering",
+      "AWS Direct Connect",
+      "Amazon Connect"
+    ],
+    correctAnswers: [2],
+    explanation: {
+      correct: "O AWS Direct Connect estabelece uma conexão de rede física dedicada e privada entre o data center ou rede corporativa da empresa e a AWS, sem passar pela internet pública.",
+      incorrect: {
+        0: "Amazon Route 53 é um serviço gerenciado de DNS e registro de domínios.",
+        1: "VPC peering conecta duas VPCs dentro da AWS, não uma rede corporativa local.",
+        3: "Amazon Connect é um serviço de contact center em nuvem."
+      }
+    }
+  },
+  {
+    id: 272,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Quais serviços ou recursos da AWS oferecem aos usuários a capacidade de criar uma conexão de rede entre duas VPCs? (Escolha dois.)",
+    options: [
+      "Amazon Route 53",
+      "VPC endpoints",
+      "VPC peering",
+      "AWS Direct Connect",
+      "AWS Transit Gateway"
+    ],
+    correctAnswers: [2, 4],
+    explanation: {
+      correct: "Tanto o VPC peering (conexão direta ponto a ponto entre duas VPCs) quanto o AWS Transit Gateway (hub central para interconectar múltiplas VPCs) permitem rotear tráfego privado entre VPCs.",
+      incorrect: {
+        0: "Amazon Route 53 realiza resolução de nomes DNS.",
+        1: "VPC endpoints conectam uma VPC de forma privada a serviços da AWS (como S3 ou DynamoDB), não a outra VPC diretamente.",
+        3: "AWS Direct Connect conecta um ambiente local (on-premises) à nuvem AWS."
+      }
+    }
+  },
+  {
+    id: 273,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Uma empresa deseja usar pilhas de aplicativos para executar uma carga de trabalho na Nuvem AWS. A empresa deseja usar instâncias pré-configuradas. Qual serviço da AWS atenderá a esses requisitos?",
+    options: [
+      "Amazon Athena",
+      "AWS Outposts",
+      "Amazon EC2",
+      "Amazon Lightsail"
+    ],
+    correctAnswers: [3],
+    explanation: {
+      correct: "O Amazon Lightsail oferece servidores virtuais privados (VPS) fáceis de usar com blueprints/pilhas pré-configuradas (como WordPress, LAMP, Node.js, Nginx) e preço mensal previsível.",
+      incorrect: {
+        0: "Amazon Athena executa consultas SQL diretamente no Amazon S3.",
+        1: "AWS Outposts estende a infraestrutura física da AWS para o data center local do cliente.",
+        2: "Amazon EC2 oferece instâncias flexíveis de infraestrutura básica, exigindo configuração manual mais detalhada de rede e pilha."
+      }
+    }
+  },
+  {
+    id: 274,
+    domain: "Faturamento, Preços e Suporte",
+    question: "Quais serviços da AWS são suportados pelos Savings Plans? (Escolha dois.)",
+    options: [
+      "Amazon DynamoDB",
+      "Amazon Redshift",
+      "Amazon RDS",
+      "Amazon EC2",
+      "Amazon SageMaker"
+    ],
+    correctAnswers: [3, 4],
+    explanation: {
+      correct: "Os Savings Plans oferecem descontos flexíveis de até 72% sobre o uso de computação no Amazon EC2, AWS Fargate, AWS Lambda e Amazon SageMaker.",
+      incorrect: {
+        0: "Amazon DynamoDB possui capacidade reservada própria, não coberta por Savings Plans.",
+        1: "Amazon Redshift utiliza nós reservados próprios.",
+        2: "Amazon RDS utiliza Instâncias Reservadas específicas do RDS."
+      }
+    }
+  },
+  {
+    id: 275,
+    domain: "Faturamento, Preços e Suporte",
+    question: "Qual serviço ou ferramenta da AWS pode fornecer recomendações de redimensionamento para recursos do Amazon EC2 sem custo adicional?",
+    options: [
+      "Amazon S3 analytics",
+      "AWS Well-Architected Tool",
+      "AWS Cost Explorer",
+      "Amazon CloudWatch"
+    ],
+    correctAnswers: [2],
+    explanation: {
+      correct: "O AWS Cost Explorer inclui recomendações nativas de redimensionamento (Right-sizing) para instâncias EC2 subutilizadas sem custo adicional.",
+      incorrect: {
+        0: "Amazon S3 Analytics analisa padrões de acesso ao armazenamento S3.",
+        1: "AWS Well-Architected Tool auxilia na revisão arquitetural contra os seis pilares.",
+        3: "Amazon CloudWatch coleta métricas e logs, mas não gera recomendações financeiras de redimensionamento diretamente."
+      }
+    }
+  },
+  {
+    id: 276,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Uma empresa opera um data warehouse em escala de petabytes para analisar seus dados. A empresa deseja uma solução que não exija gerenciamento manual de hardware e software. Qual serviço da AWS atenderá a esses requisitos?",
+    options: [
+      "Amazon Redshift",
+      "Amazon Neptune",
+      "Amazon ElastiCache",
+      "Amazon DocumentDB (com compatibilidade com MongoDB)"
+    ],
+    correctAnswers: [0],
+    explanation: {
+      correct: "O Amazon Redshift é um data warehouse totalmente gerenciado em escala de petabytes, onde a AWS cuida do provisionamento de hardware, backups e patches do software.",
+      incorrect: {
+        1: "Amazon Neptune é um banco de dados de grafos.",
+        2: "Amazon ElastiCache é um serviço de cache em memória (Redis/Memcached).",
+        3: "Amazon DocumentDB é um banco de dados NoSQL orientado a documentos."
+      }
+    }
+  },
+  {
+    id: 277,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Uma biblioteca deseja automatizar a classificação de livros eletrônicos com base no conteúdo dos livros. Qual serviço AWS a biblioteca deve usar para atender a esse requisito?",
+    options: [
+      "Amazon CloudSearch",
+      "Amazon Comprehend",
+      "Amazon Redshift",
+      "Amazon Aurora"
+    ],
+    correctAnswers: [1],
+    explanation: {
+      correct: "O Amazon Comprehend é um serviço de processamento de linguagem natural (PLN) que utiliza machine learning para analisar textos, extrair tópicos, entidades e classificar documentos automaticamente.",
+      incorrect: {
+        0: "Amazon CloudSearch é um mecanismo de busca gerenciado para sites e aplicativos.",
+        2: "Amazon Redshift é um data warehouse analítico.",
+        3: "Amazon Aurora é um banco de dados relacional."
+      }
+    }
+  },
+  {
+    id: 278,
+    domain: "Segurança e Conformidade",
+    question: "Qual tarefa é de responsabilidade da AWS, de acordo com o modelo de responsabilidade compartilhada da AWS?",
+    options: [
+      "Proteção da infraestrutura de rede física",
+      "Criptografia de dados de aplicativos",
+      "Configuração de firewalls",
+      "Autenticação de usuários do aplicativo"
+    ],
+    correctAnswers: [0],
+    explanation: {
+      correct: "A AWS é responsável pela segurança 'da' nuvem, o que inclui proteger fisicamente os data centers, roteadores, cabos e toda a infraestrutura física de rede.",
+      incorrect: {
+        1: "Criptografar os dados dos aplicativos é responsabilidade do cliente.",
+        2: "Configurar firewalls virtuais (Security Groups, Network ACLs, WAF) é responsabilidade do cliente.",
+        3: "Gerenciar autenticação e permissões dos usuários é responsabilidade do cliente."
+      }
+    }
+  },
+  {
+    id: 279,
+    domain: "Conceitos de Nuvem",
+    question: "Quais opções são recomendações de jornada de transformação em nuvem do AWS Cloud Adoption Framework (AWS CAF)? (Escolha dois.)",
+    options: [
+      "Fase de visualização",
+      "Fase de alinhamento",
+      "Fase de avaliação",
+      "Fase de migração e modernização",
+      "Fase de mobilização"
+    ],
+    correctAnswers: [0, 1],
+    explanation: {
+      correct: "As quatro fases oficiais da jornada de transformação do AWS CAF são: Visualizar (Envision), Alinhar (Align), Lançar (Launch) e Escalar (Scale).",
+      incorrect: {
+        2: "Avaliação (Assess) pertence ao framework de migração (MAP), não às quatro fases do AWS CAF.",
+        3: "Migração e modernização pertence às fases do AWS Migration Acceleration Program (MAP).",
+        4: "Mobilização (Mobilize) também pertence ao framework de migração MAP."
+      }
+    }
+  },
+  {
+    id: 280,
+    domain: "Segurança e Conformidade",
+    question: "Uma empresa deseja gerar uma lista de usuários IAM. A empresa também deseja visualizar o status de diversas credenciais associadas aos usuários, como senha, chaves de acesso e dispositivos de autenticação multifator (MFA). Qual serviço ou recurso da AWS atenderá a esses requisitos?",
+    options: [
+      "Relatório de credenciais do IAM",
+      "AWS Identity and Access Management Access Analyzer",
+      "AWS IAM Identity Center (AWS Single Sign-On)",
+      "AWS Cost and Usage Report"
+    ],
+    correctAnswers: [0],
+    explanation: {
+      correct: "O Relatório de credenciais do IAM (IAM Credential Report) gera um arquivo CSV listando todos os usuários da conta e o estado completo de suas senhas, chaves de acesso e MFA.",
+      incorrect: {
+        1: "IAM Access Analyzer identifica recursos compartilhados externamente com outras contas ou público.",
+        2: "IAM Identity Center centraliza o login único (SSO) da força de trabalho.",
+        3: "AWS Cost and Usage Report detalha custos e consumo financeiro da conta."
+      }
+    }
+  },
+  {
+    id: 281,
+    domain: "Conceitos de Nuvem",
+    question: "Uma empresa está projetando suas cargas de trabalho da AWS para que os componentes possam ser atualizados regularmente e para que as alterações possam ser feitas em incrementos pequenos e reversíveis. Qual pilar do AWS Well-Architected Framework é compatível com esse design?",
+    options: [
+      "Eficiência de desempenho",
+      "Segurança",
+      "Excelência operacional",
+      "Confiabilidade"
+    ],
+    correctAnswers: [2],
+    explanation: {
+      correct: "Fazer alterações frequentes, pequenas e reversíveis é um princípio fundamental do pilar de Excelência Operacional do AWS Well-Architected Framework.",
+      incorrect: {
+        0: "Eficiência de desempenho foca no uso otimizado de recursos computacionais.",
+        1: "Segurança foca na proteção de dados, identidades e sistemas.",
+        3: "Confiabilidade foca na resiliência e recuperação automática de falhas."
+      }
+    }
+  },
+  {
+    id: 282,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Uma empresa deseja rastrear tags, buckets e prefixos para seus objetos do Amazon S3. Qual recurso do S3 atenderá a esse requisito?",
+    options: [
+      "Ciclo de vida S3",
+      "Relatório de inventário S3",
+      "Versionamento S3",
+      "ACLs S3"
+    ],
+    correctAnswers: [1],
+    explanation: {
+      correct: "O Relatório de inventário do Amazon S3 (S3 Inventory) gera listas auditáveis diárias ou semanais dos objetos e seus metadados (tags, tamanho, criptografia, status de replicação) por bucket ou prefixo.",
+      incorrect: {
+        0: "Ciclo de vida S3 automatiza a transição entre classes de armazenamento ou expiração de objetos.",
+        2: "Versionamento S3 mantém múltiplas versões de um mesmo objeto.",
+        3: "ACLs S3 controlam permissões básicas de acesso."
+      }
+    }
+  },
+  {
+    id: 283,
+    domain: "Segurança e Conformidade",
+    question: "Uma empresa deseja permitir que os usuários autentiquem e autorizem várias contas da AWS usando um único conjunto de credenciais. Qual serviço ou recurso da AWS atenderá a esse requisito?",
+    options: [
+      "AWS Control Tower",
+      "AWS IAM Identity Center (AWS Single Sign-On)",
+      "Usuário IAM",
+      "AWS Organizations"
+    ],
+    correctAnswers: [1],
+    explanation: {
+      correct: "O AWS IAM Identity Center permite gerenciar centralmente o acesso Single Sign-On (SSO) para que os usuários façam login com um único conjunto de credenciais em todas as contas do AWS Organizations.",
+      incorrect: {
+        0: "AWS Control Tower automatiza a criação e governança de landing zones multi-conta.",
+        2: "Um usuário IAM tradicional pertence apenas a uma única conta AWS.",
+        3: "AWS Organizations gerencia contas e políticas SCP, mas o serviço de SSO é o IAM Identity Center."
+      }
+    }
+  },
+  {
+    id: 284,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Uma empresa deseja usar a Nuvem AWS para implantar um aplicativo globalmente. Qual modelo de implantação de arquitetura a empresa deve utilizar para atender a esse requisito?",
+    options: [
+      "Multi-região",
+      "Região única",
+      "Única-AZ",
+      "Multi-AZ"
+    ],
+    correctAnswers: [0],
+    explanation: {
+      correct: "Uma implantação Multi-região distribui a aplicação em várias Regiões geográficas da AWS ao redor do mundo, reduzindo a latência global e aumentando a resiliência regional.",
+      incorrect: {
+        1: "Região única limita a hospedagem a apenas uma localização geográfica.",
+        2: "Única-AZ concentra toda a aplicação em um único data center, sem redundância.",
+        3: "Multi-AZ distribui recursos dentro de uma mesma Região, não globalmente."
+      }
+    }
+  },
+  {
+    id: 285,
+    domain: "Segurança e Conformidade",
+    question: "Uma empresa está migrando seus aplicativos locais para a Nuvem AWS. A empresa deseja garantir que os aplicativos recebam apenas as permissões mínimas necessárias para realizar todas as operações. Qual serviço da AWS atenderá a esses requisitos?",
+    options: [
+      "Amazon Macie",
+      "AWS Identity and Access Management (IAM)",
+      "Amazon GuardDuty",
+      "Amazon CloudWatch"
+    ],
+    correctAnswers: [1],
+    explanation: {
+      correct: "O AWS IAM permite criar políticas granulares e funções (Roles) aplicando o princípio de privilégio mínimo para controlar exatamente quais ações e recursos cada aplicativo pode acessar.",
+      incorrect: {
+        0: "Amazon Macie descobre e protege dados sensíveis no S3.",
+        2: "Amazon GuardDuty detecta ameaças inteligentes na conta.",
+        3: "Amazon CloudWatch monitora métricas e logs."
+      }
+    }
+  },
+  {
+    id: 286,
+    domain: "Conceitos de Nuvem",
+    question: "Quais opções são recursos de perspectiva de governança do AWS Cloud Adoption Framework (AWS CAF)? (Escolha dois.)",
+    options: [
+      "Gestão da inovação",
+      "Gerenciamento de portfólio de aplicativos",
+      "Gestão financeira em nuvem",
+      "Gerenciamento de identidade e acesso",
+      "Gestão de produtos"
+    ],
+    correctAnswers: [1, 2],
+    explanation: {
+      correct: "Gerenciamento de portfólio de aplicativos (Application Portfolio Management) e Gestão financeira em nuvem (Cloud Financial Management) são capacidades oficiais da perspectiva de Governança do AWS CAF.",
+      incorrect: {
+        0: "Gestão da inovação pertence à perspectiva de Negócios.",
+        3: "Gerenciamento de identidade e acesso pertence à perspectiva de Segurança.",
+        4: "Gestão de produtos pertence à perspectiva de Negócios."
+      }
+    }
+  },
+  {
+    id: 287,
+    domain: "Conceitos de Nuvem",
+    question: "Qual serviço da AWS oferece um local único para monitorar o progresso das migrações de aplicativos?",
+    options: [
+      "AWS Service Catalog",
+      "AWS Application Migration Service",
+      "AWS Application Discovery Service",
+      "AWS Migration Hub"
+    ],
+    correctAnswers: [3],
+    explanation: {
+      correct: "O AWS Migration Hub fornece um painel centralizado para acompanhar o status e o progresso das migrações de aplicativos e bancos de dados realizadas por várias ferramentas da AWS e parceiros.",
+      incorrect: {
+        0: "AWS Service Catalog gerencia catálogos internos de produtos de TI aprovados.",
+        1: "AWS Application Migration Service executa a replicação lift-and-shift dos servidores.",
+        2: "AWS Application Discovery Service coleta inventário e métricas dos servidores locais antes da migração."
+      }
+    }
+  },
+  {
+    id: 288,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Uma empresa lançou uma instância do Amazon EC2 com o Amazon Linux 2 Amazon Machine Image (AMI) mais recente. Quais ações um administrador de sistema pode realizar para se conectar à instância do EC2? (Escolha dois.)",
+    options: [
+      "Use uma conexão Remote Desktop Protocol (RDP).",
+      "Use o Amazon Connect.",
+      "Use o Amazon EC2 Instance Connect.",
+      "Use o AWS Batch.",
+      "Use o gerenciador de sessões do AWS Systems Manager."
+    ],
+    correctAnswers: [2, 4],
+    explanation: {
+      correct: "Para instâncias Amazon Linux 2, é possível conectar-se via SSH utilizando o Amazon EC2 Instance Connect (direto pelo navegador/CLI) ou sem abrir portas de entrada usando o AWS Systems Manager Session Manager.",
+      incorrect: {
+        0: "RDP (Remote Desktop Protocol) é utilizado para acesso gráfico a instâncias Windows Server, não Linux.",
+        1: "Amazon Connect é um serviço de contact center em nuvem.",
+        3: "AWS Batch agenda e executa trabalhos de computação em lote."
+      }
+    }
+  },
+  {
+    id: 289,
+    domain: "Conceitos de Nuvem",
+    question: "Qual conceito de arquitetura descreve a capacidade de implantar recursos sob demanda e liberar recursos quando eles não forem mais necessários?",
+    options: [
+      "Arquitetura dissociada",
+      "Resiliência",
+      "Elasticidade",
+      "Alta disponibilidade"
+    ],
+    correctAnswers: [2],
+    explanation: {
+      correct: "Elasticidade é a capacidade de adquirir recursos automaticamente quando a demanda aumenta e liberá-los quando não são mais necessários.",
+      incorrect: {
+        0: "Arquitetura dissociada reduz dependências diretas entre componentes.",
+        1: "Resiliência é a capacidade de resistir e se recuperar de falhas.",
+        3: "Alta disponibilidade garante que o sistema permaneça acessível com tempo de inatividade mínimo."
+      }
+    }
+  },
+  {
+    id: 290,
+    domain: "Segurança e Conformidade",
+    question: "Qual tarefa exige que um usuário faça login como usuário raiz da conta da AWS?",
+    options: [
+      "A exclusão de uma conta AWS",
+      "A criação de uma organização no AWS Organizations",
+      "A exclusão de usuários IAM",
+      "A exclusão de instâncias do Amazon EC2"
+    ],
+    correctAnswers: [0],
+    explanation: {
+      correct: "O encerramento (exclusão) definitivo de uma conta da AWS é uma das poucas tarefas restritas exclusivamente às credenciais do usuário raiz (root user).",
+      incorrect: {
+        1: "Um usuário IAM com permissões adequadas pode criar uma organização no AWS Organizations.",
+        2: "Usuários IAM com permissões administrativas podem excluir outros usuários IAM.",
+        3: "Usuários IAM autorizados podem encerrar instâncias EC2."
+      }
+    }
+  },
+  {
+    id: 291,
+    domain: "Faturamento, Preços e Suporte",
+    question: "O que a classe de armazenamento Intelligent-Tiering do Amazon S3 oferece?",
+    options: [
+      "Economia automática de custos ao mover objetos entre camadas com base em mudanças no padrão de acesso.",
+      "Armazenamento seguro, durável e de menor custo para arquivamento de dados.",
+      "Retenção de dados a longo prazo, copiando-os para um volume criptografado do Amazon Elastic Block Store (Amazon EBS).",
+      "Flexibilidade de pagamento através da reserva de capacidade de armazenamento."
+    ],
+    correctAnswers: [0],
+    explanation: {
+      correct: "O S3 Intelligent-Tiering monitora os padrões de acesso e move automaticamente os objetos entre camadas de acesso frequente, infrequente e arquivamento sem impacto de desempenho ou taxas de recuperação.",
+      incorrect: {
+        1: "O menor custo absoluto para arquivamento frio pertence ao S3 Glacier Deep Archive.",
+        2: "O S3 não copia dados automaticamente para volumes EBS.",
+        3: "Não exige reserva antecipada de capacidade."
+      }
+    }
+  },
+  {
+    id: 292,
+    domain: "Faturamento, Preços e Suporte",
+    question: "Uma empresa precisa de instâncias do Amazon EC2 para uma carga de trabalho que possa tolerar interrupções. Qual opção de compra de instância do EC2 atende a esse requisito com o MAIOR desconto em comparação aos preços sob demanda?",
+    options: [
+      "Instâncias reservadas conversíveis",
+      "Instâncias reservadas padrão",
+      "Hosts Dedicados",
+      "Instâncias Spot"
+    ],
+    correctAnswers: [3],
+    explanation: {
+      correct: "As Instâncias Spot oferecem o maior desconto possível (até 90% em relação aos preços sob demanda) para cargas de trabalho flexíveis e tolerantes a interrupções.",
+      incorrect: {
+        0: "Instâncias reservadas conversíveis oferecem descontos de até 66%.",
+        1: "Instâncias reservadas padrão oferecem descontos de até 72%.",
+        2: "Hosts Dedicados são servidores físicos exclusivos sem desconto agressivo de capacidade ociosa."
+      }
+    }
+  },
+  {
+    id: 293,
+    domain: "Conceitos de Nuvem",
+    question: "Uma empresa está planejando migrar para a Nuvem AWS. A empresa deseja identificar resultados de negócios mensuráveis que expliquem o valor da decisão da empresa de migrar. Qual fase da jornada de transformação da nuvem inclui essas atividades?",
+    options: [
+      "Lançamento",
+      "Visualize",
+      "Alinhar",
+      "Escala"
+    ],
+    correctAnswers: [1],
+    explanation: {
+      correct: "A fase Visualize (Envision) do AWS CAF concentra-se em identificar oportunidades de transformação e vincular metas estratégicas a resultados de negócios mensuráveis.",
+      incorrect: {
+        0: "Lançar (Launch) foca na implantação de pilotos em produção.",
+        2: "Alinhar (Align) foca em identificar lacunas de capacidade entre equipes e processos.",
+        3: "Escala (Scale) foca em expandir a adoção da nuvem para toda a organização."
+      }
+    }
+  },
+  {
+    id: 294,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Qual serviço ou componente da AWS permite que o tráfego de entrada da Internet acesse uma VPC?",
+    options: [
+      "VPC peering",
+      "Internet Gateway",
+      "NAT Gateway",
+      "AWS WAF"
+    ],
+    correctAnswers: [1],
+    explanation: {
+      correct: "O Internet Gateway (IGW) é o componente anexado à VPC que permite a comunicação bidirecional (entrada e saída) entre sub-redes públicas e a internet.",
+      incorrect: {
+        0: "VPC peering conecta duas VPCs privadamente sem internet.",
+        2: "NAT Gateway permite apenas tráfego de saída de sub-redes privadas para a internet, bloqueando conexões iniciadas externamente.",
+        3: "AWS WAF é um firewall de aplicação web que filtra requisições HTTP/HTTPS."
+      }
+    }
+  },
+  {
+    id: 295,
+    domain: "Conceitos de Nuvem",
+    question: "Qual diretriz é um princípio de design bem arquitetado para a construção de aplicativos em nuvem?",
+    options: [
+      "Provisão de recursos para capacidade máxima.",
+      "Use componentes firmemente acoplados.",
+      "Projeto para recuperação automatizada de falhas.",
+      "Mantenha os dados estáticos mais próximos dos recursos de computação."
+    ],
+    correctAnswers: [2],
+    explanation: {
+      correct: "Projetar para recuperação automatizada de falhas (como o uso de Auto Scaling, health checks e implantações Multi-AZ) é um princípio central do pilar de Confiabilidade.",
+      incorrect: {
+        0: "Provisionar para capacidade máxima gera desperdício; a nuvem permite escalar sob demanda.",
+        1: "Componentes devem ser fracamente acoplados para isolar falhas.",
+        3: "Dados estáticos devem ficar próximos aos usuários finais (via CloudFront), não presos aos servidores de computação."
+      }
+    }
+  },
+  {
+    id: 296,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Uma empresa precisa migrar 75 petabytes de dados de seus data centers locais para a AWS. Qual serviço da AWS a empresa deve usar para atender a esses requisitos de maneira MAIS econômica?",
+    options: [
+      "AWS Direct Connect",
+      "AWS Snowmobile",
+      "Armazenamento do AWS Snowball Edge otimizado",
+      "AWS Storage Gateway"
+    ],
+    correctAnswers: [1],
+    explanation: {
+      correct: "O AWS Snowmobile é um caminhão contêiner seguro projetado para migrar volumes massivos de dezenas de petabytes até 100 PB de forma rápida e econômica.",
+      incorrect: {
+        0: "Transferir 75 PB pela rede via Direct Connect levaria meses ou anos e exigiria largura de banda altíssima.",
+        2: "Seriam necessários quase mil dispositivos Snowball Edge (80 TB cada) para mover 75 PB.",
+        3: "AWS Storage Gateway é voltado para acesso híbrido contínuo, não migração única de 75 PB."
+      }
+    }
+  },
+  {
+    id: 297,
+    domain: "Faturamento, Preços e Suporte",
+    question: "De que forma a Nuvem AWS oferece menor custo total de propriedade (TCO) de recursos de computação do que os data centers locais? (Escolha dois.)",
+    options: [
+      "A AWS elimina a necessidade de equipe de TI local.",
+      "A AWS oferece um modelo de preços único para instâncias do Amazon EC2.",
+      "A AWS utiliza economias de escala para reduzir continuamente os preços.",
+      "A AWS foi projetada para alta disponibilidade, o que elimina o tempo de inatividade do usuário.",
+      "A AWS substitui despesas de capital iniciais por custos pré-pagos."
+    ],
+    correctAnswers: [2, 4],
+    explanation: {
+      correct: "A AWS reduz o TCO ao substituir investimentos iniciais em hardware (CapEx) por pagamento variável conforme o uso (OpEx) e ao repassar suas economias de escala em reduções contínuas de preços.",
+      incorrect: {
+        0: "A empresa ainda precisa de profissionais de TI para gerenciar aplicações, dados e arquitetura na nuvem.",
+        1: "Existem vários modelos de preços no EC2 (On-Demand, Spot, Savings Plans, Reserved).",
+        3: "Alta disponibilidade depende de como o cliente projeta sua arquitetura na nuvem."
+      }
+    }
+  },
+  {
+    id: 298,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Uma empresa deseja implantar alguns de seus recursos na Nuvem AWS. Para atender aos requisitos regulamentares, os dados devem permanecer locais e nas instalações. Deve haver baixa latência entre a AWS e os recursos da empresa. Qual serviço ou recurso da AWS pode ser usado para atender a esses requisitos?",
+    options: [
+      "AWS Outposts",
+      "Zonas de disponibilidade",
+      "Zonas de comprimento de onda AWS (Wavelength Zones)",
+      "Zonas locais da AWS"
+    ],
+    correctAnswers: [0],
+    explanation: {
+      correct: "O AWS Outposts instala racks físicos gerenciados pela AWS diretamente dentro do data center local da empresa, garantindo residência local dos dados e latência ultrabaixa.",
+      incorrect: {
+        1: "Zonas de disponibilidade ficam nos data centers regionais da AWS, fora das instalações do cliente.",
+        2: "Wavelength Zones ficam dentro das redes 5G das operadoras de telecomunicações.",
+        3: "Zonas locais da AWS (Local Zones) ficam em instalações da AWS próximas a grandes centros urbanos, não nas dependências privadas do cliente."
+      }
+    }
+  },
+  {
+    id: 299,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Quais dos seguintes serviços da AWS não têm servidor? (Escolha dois.)",
+    options: [
+      "Amazon EC2",
+      "Amazon Elastic Kubernetes Service (Amazon EKS)",
+      "AWS Outposts",
+      "AWS Lambda",
+      "AWS Fargate"
+    ],
+    correctAnswers: [3, 4],
+    explanation: {
+      correct: "O AWS Lambda (execução de funções orientada a eventos) e o AWS Fargate (mecanismo de computação serverless para contêineres) eliminam a necessidade de provisionar ou gerenciar servidores.",
+      incorrect: {
+        0: "Amazon EC2 oferece servidores virtuais gerenciados pelo cliente.",
+        1: "Amazon EKS exige gerenciar nós de trabalho EC2 (a menos que combinado com Fargate).",
+        2: "AWS Outposts consiste em servidores físicos instalados localmente."
+      }
+    }
+  },
+  {
+    id: 300,
+    domain: "Faturamento, Preços e Suporte",
+    question: "Quando um usuário deseja utilizar suas licenças de software existentes por soquete, por núcleo ou por máquina virtual para um servidor Microsoft Windows em execução na AWS, qual tipo de instância do Amazon EC2 é necessário?",
+    options: [
+      "Instâncias Spot",
+      "Instâncias Dedicadas",
+      "Instâncias Reservadas",
+      "Hosts Dedicados"
+    ],
+    correctAnswers: [3],
+    explanation: {
+      correct: "Os Hosts Dedicados (Dedicated Hosts) fornecem um servidor físico exclusivo com visibilidade total de soquetes e núcleos físicos, permitindo aplicar licenças existentes (BYOL) vinculadas a hardware.",
+      incorrect: {
+        0: "Instâncias Spot rodam em hardware compartilhado sem visibilidade de soquetes físicos.",
+        1: "Instâncias Dedicadas isolam o hardware no nível da conta, mas não expõem soquetes/núcleos físicos para licenciamento BYOL.",
+        2: "Instâncias Reservadas são apenas um modelo de desconto de faturamento."
+      }
+    }
+  },
+  {
+    id: 301,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Um arquiteto de soluções precisa manter uma frota de instâncias do Amazon EC2 para que quaisquer instâncias danificadas sejam substituídas por novas. Qual serviço da AWS o arquiteto de soluções deve usar?",
+    options: [
+      "AWS Auto Scaling",
+      "Amazon GuardDuty",
+      "Amazon Elastic Container Service (Amazon ECS)",
+      "AWS Shield"
+    ],
+    correctAnswers: [0],
+    explanation: {
+      correct: "O AWS Auto Scaling (e o Amazon EC2 Auto Scaling) monitora continuamente a integridade das instâncias e encerra e substitui automaticamente qualquer instância não íntegra para manter a capacidade desejada.",
+      incorrect: {
+        1: "Amazon GuardDuty detecta ameaças de segurança.",
+        2: "Amazon ECS orquestra contêineres.",
+        3: "AWS Shield protege contra ataques DDoS."
+      }
+    }
+  },
+  {
+    id: 302,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "Qual serviço da AWS fornece aplicativos locais com acesso de baixa latência aos dados armazenados na Nuvem AWS?",
+    options: [
+      "Amazon CloudFront",
+      "AWS DataSync",
+      "AWS Storage Gateway",
+      "AWS Backup"
+    ],
+    correctAnswers: [2],
+    explanation: {
+      correct: "O AWS Storage Gateway conecta aplicativos locais ao armazenamento em nuvem (como o Amazon S3) mantendo um cache local dos dados acessados com frequência para garantir latência ultrabaixa.",
+      incorrect: {
+        0: "Amazon CloudFront entrega conteúdo web globalmente para usuários finais na internet, não integra sistemas de arquivos locais a buckets.",
+        1: "AWS DataSync realiza transferências agendadas de dados entre locais e nuvem.",
+        3: "AWS Backup centraliza políticas de backup na nuvem."
+      }
+    }
+  },
+  {
+    id: 303,
+    domain: "Tecnologia e Serviços em Nuvem",
+    question: "O que o Amazon CloudFront oferece?",
+    options: [
+      "Distribuição automática do tráfego de entrada de aplicativos em vários destinos, como instâncias do Amazon EC2, contêineres, endereços IP e funções do AWS Lambda.",
+      "Entrega segura de dados, vídeos, aplicativos e APIs para usuários em todo o mundo com baixa latência.",
+      "Dimensionamento automático para todos os recursos para alimentar um aplicativo a partir de uma única interface unificada.",
+      "Capacidade de gerenciar diretamente o tráfego globalmente por meio de uma variedade de tipos de roteamento, incluindo roteamento baseado em latência, DNS geográfico, proximidade geográfica e round robin ponderado."
+    ],
+    correctAnswers: [1],
+    explanation: {
+      correct: "O Amazon CloudFront é uma rede global de entrega de conteúdo (CDN) que entrega dados, vídeos, aplicativos e APIs com baixa latência e altas taxas de transferência através de pontos de presença globais.",
+      incorrect: {
+        0: "Distribuir tráfego de entrada entre instâncias EC2, contêineres e Lambda descreve o Elastic Load Balancing (ELB).",
+        2: "Dimensionar vários recursos em uma interface unificada descreve o AWS Auto Scaling.",
+        3: "Roteamento DNS geográfico e ponderado descreve o Amazon Route 53."
+      }
+    }
+  },
+  {
+    id: 304,
+    domain: "Segurança e Conformidade",
+    question: "Quem é responsável por gerenciar o acesso de usuários e chaves secretas do IAM de acordo com o modelo de responsabilidade compartilhada da AWS?",
+    options: [
+      "O acesso e as chaves secretas do IAM são estáticos, portanto não há necessidade de alterná-los.",
+      "O cliente é responsável pela rotação das chaves.",
+      "A equipe do AWS Support fará o rodízio de chaves quando solicitado pelo cliente.",
+      "A AWS irá alternar as chaves sempre que necessário."
+    ],
+    correctAnswers: [1],
+    explanation: {
+      correct: "No modelo de responsabilidade compartilhada, o cliente é integralmente responsável por gerenciar identidades, permissões e rotacionar periodicamente as chaves de acesso dos usuários IAM.",
+      incorrect: {
+        0: "Chaves estáticas devem ser rotacionadas regularmente (idealmente a cada 90 dias) ou substituídas por credenciais temporárias via IAM Roles.",
+        2: "O AWS Support não gerencia nem rotaciona credenciais internas da conta do cliente.",
+        3: "A AWS não altera chaves de acesso de usuários IAM do cliente."
+      }
+    }
+  },
+  {
+    id: 305,
+    domain: "Segurança e Conformidade",
+    question: "Uma empresa precisa executar um firewall de terceiros pré-instalado em uma instância do Amazon EC2. Qual serviço ou recurso da AWS pode fornecer esta solução?",
+    options: [
+      "AWS Marketplace",
+      "AWS Trusted Advisor",
+      "Grupos de segurança",
+      "ACLs de rede"
+    ],
+    correctAnswers: [0],
+    explanation: {
+      correct: "O AWS Marketplace oferece um amplo catálogo de imagens de máquina (AMIs) pré-configuradas com firewalls e appliances virtuais de segurança de fornecedores parceiros (como Palo Alto, Fortinet e Cisco).",
+      incorrect: {
+        1: "AWS Trusted Advisor fornece recomendações de boas práticas na conta.",
+        2: "Grupos de segurança são firewalls nativos da AWS, não appliances de terceiros.",
+        3: "ACLs de rede são filtros nativos sem estado da VPC."
+      }
+    }
   }
 ];
